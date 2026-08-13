@@ -1,0 +1,13 @@
+{
+  "accuracy": 1.0,
+  "precision_weighted": 1.0,
+  "recall_weighted": 1.0,
+  "f1_weighted": 1.0,
+  "training_samples": 144,
+  "testing_samples": 36,
+  "labels": [
+    "low",
+    "medium",
+    "high"
+  ]
+}
